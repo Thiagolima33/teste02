@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "routes": [
+    { "src": "^/$", "dest": "/frontend/index.html" },
+    { "src": "^/frontend/(.*)$", "dest": "/frontend/$1" },
+    { "src": "^/api/login$", "dest": "/api/login.js" },
+    { "src": "^/api/obras$", "dest": "/api/obras.js" },
+    { "src": "^/api/atividades$", "dest": "/api/atividades.js" },
+    { "src": "^/api/producao$", "dest": "/api/producao.js" },
+    { "src": "^/frontend/painel$", "dest": "/frontend/painel.html" }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "afericao-diaria",
+  "private": true,
+  "type": "module",
+  "dependencies": { "jsonwebtoken": "^9.0.2", "mysql2": "^3.9.7" }
+}
